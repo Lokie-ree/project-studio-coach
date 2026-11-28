@@ -148,6 +148,7 @@ constraint in the repo; everything downstream follows from it.
   Aggregate, Persistent Text Streaming, plus built-in crons.
 - The coaching agent uses **OpenAI models via the Vercel AI SDK
   (`@ai-sdk/openai`)**. **NEVER call the Anthropic API anywhere in this repo.**
+  Enforced by `npm run lint` (`eslint.config.js`) and the `lint` CI workflow.
 - All model calls happen **server-side in Convex actions**. The API key never
   reaches the browser.
 - **Vite + React + TypeScript** frontend.
